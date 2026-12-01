@@ -1,25 +1,25 @@
 {
  "_meta": {
   "descripcion": "Constituciones por escritura en el Diario Oficial y composición de los socios de las sociedades constituidas en el Registro de Empresas y Sociedades, por mes.",
-  "fuente": "Ministerio de Economía, Fomento y Turismo, informe mensual de creación de empresas y cooperativas de septiembre de 2026, planilla de figuras y cuadros (actualizada el 22-oct-2026). Elaborada por la División de Política Comercial e Industrial con datos de la División de Empresas de Menor Tamaño.",
-  "fuente_url": "https://www.economia.gob.cl/2026/10/26/informe-de-creacion-de-empresas-y-cooperativas-septiembre-2026.htm",
-  "archivo_url": "https://www.economia.gob.cl/wp-content/uploads/2026/10/figuras-y-cuadros-informe-res-septiembre-2026.xlsx",
+  "fuente": "Ministerio de Economía, Fomento y Turismo, informe mensual de creación de empresas y cooperativas de octubre de 2026, planilla de figuras y cuadros (actualizada el 23-nov-2026). Elaborada por la División de Política Comercial e Industrial con datos de la División de Empresas de Menor Tamaño.",
+  "fuente_url": "https://www.economia.gob.cl/2026/11/25/informe-de-creacion-de-empresas-y-cooperativas-octubre-2026.htm",
+  "archivo_url": "https://www.economia.gob.cl/wp-content/uploads/2026/11/figuras-y-cuadros-informe-res-octubre-2026.xlsx",
   "metodo": "Se copian sin cambios las series mensuales de las figuras 2 (Diario Oficial), 6 (socios por sexo), 7 (sociedades según el sexo de sus socios) y 9 (según su nacionalidad). Las sumas por año y los porcentajes son cálculo propio.",
   "nivel": 1,
-  "control": "La columna del Registro de la figura 2 reproduce la serie mensual calculada desde el CSV del Registro en 150 de 160 meses; los demás difieren en 1 a 3 sociedades (extracciones distintas del mismo registro).",
+  "control": "La columna del Registro de la figura 2 reproduce la serie mensual calculada desde el CSV del Registro en 152 de 162 meses; los demás difieren en 1 a 3 sociedades (extracciones distintas del mismo registro).",
   "limites": [
    "El Diario Oficial cuenta sociedades constituidas por escritura pública; el informe no las desagrega por comuna ni por región.",
    "Los socios por sexo y nacionalidad son solo los de las sociedades del Registro, no los de las constituidas en el Diario Oficial.",
    "El informe no declara licencia de uso; se publican las series con cita de la fuente."
   ],
-  "generado": "2026-10-26",
+  "generado": "2026-12-01",
   "script": "scripts/economia_res.py",
   "licencia": "Series del Ministerio de Economía sin licencia declarada, citadas como fuente. Sumas y porcentajes: CC BY 4.0 (Radar Emprende, de Tercera Letra SpA)."
  },
  "corte": {
   "anio": 2026,
-  "mes": 9,
-  "actualizado": "2026-10-22"
+  "mes": 10,
+  "actualizado": "2026-11-23"
  },
  "diario_oficial": {
   "2013-05": 5812,
@@ -182,7 +182,8 @@
   "2026-06": 1594,
   "2026-07": 1619,
   "2026-08": 1846,
-  "2026-09": 1565
+  "2026-09": 1565,
+  "2026-10": 1531
  },
  "socios_sexo": {
   "2013-05": {
@@ -1150,6 +1151,12 @@
    "hombres": 13978,
    "mujeres": 8509,
    "sin_dato": 36
+  },
+  "2026-10": {
+   "total": 24600,
+   "hombres": 15374,
+   "mujeres": 9200,
+   "sin_dato": 26
   }
  },
  "sociedades_sexo": {
@@ -2118,6 +2125,12 @@
    "solo_hombres": 9612,
    "mixtas": 2294,
    "sin_dato": 30
+  },
+  "2026-10": {
+   "solo_mujeres": 5903,
+   "solo_hombres": 10738,
+   "mixtas": 2389,
+   "sin_dato": 20
   }
  },
  "sociedades_nacionalidad": {
@@ -3086,6 +3099,12 @@
    "solo_extranjeras": 2007,
    "mixtas": 289,
    "total": 17310
+  },
+  "2026-10": {
+   "solo_chilenas": 16501,
+   "solo_extranjeras": 2229,
+   "mixtas": 320,
+   "total": 19050
   }
  }
 }
