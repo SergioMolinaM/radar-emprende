@@ -24,10 +24,11 @@
   - (3) Crece por comuna y las 106 convocatorias: remite a una fuente pública, con un solo ejemplo.
   - Veredicto: trae parte de lo omitido, solo de Crece. El resto del amparo sigue sin respuesta.
 
+- Decisión de Sergio, 04-12: «lo de sercotec no lo escales». No se avisa al CPLT en el C16118-26 ni se presenta
+  amparo por la 3223. Se descartó avisar (recomendación de Claude). La fila de la 3223 queda `cerrada` en el registro.
+
 ### Pendiente
-- Sergio decide si se avisa al CPLT en el C16118-26. Recomendación: avisar, con lo que llegó y lo que sigue faltando,
-  para que la respuesta de la 3223 no se lea como cumplimiento de todo el amparo. Plazo de amparo propio de la 3223:
-  15-12-2026 (script de transparencia).
+- El C16118-26 sigue su curso en el CPLT sin aviso nuevo; las notificaciones llegan por correo.
 - Bajar del Explorador la cobertura comunal de Crece 2023-2025 y ver si separa postulaciones de beneficiarios.
 
 ### Estado del repo
