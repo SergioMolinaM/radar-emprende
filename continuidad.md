@@ -1,5 +1,38 @@
 # Continuidad — Radar Emprende (antes Radar Pyme)
 
+## 2026-12-04 — respuesta de SERCOTEC a la AH012T0003223 (desde la sesión «Raíz»)
+
+### Hecho
+- Respuesta del 23-11 (carta G.G. N° 320, firmada por Gerhard Brandt Jara por orden del gerente general) archivada en
+  `data-raw/transparencia/sercotec/AH012T0003223/`: carta, `Beneficiarios_Crece_Antofagasta_x_comuna_2023.xlsx`,
+  `Respuesta_punto_3___Transparencia_3223.xlsx` y acuse. Registro: `transparencia/solicitudes.csv`, estado `parcial`.
+- Qué trae, punto por punto de la solicitud:
+  1. Crece por comuna, postulaciones y beneficiarios por separado: no lo entrega. Remite al Explorador Territorial
+     (explorador.sercotec.cl, «Presupuesto y Cobertura Comunal»), 2023-2025; 2026 en adjudicación. Adjunta un
+     ejemplo exportado: Antofagasta 2023, 7 comunas, 81 adjudicados, $405.000.000 (filtro «Estado del Proyecto es
+     Adjudicado»). Si el Explorador da las postulaciones por separado: no verificado.
+  2. Monto total por convocatoria: dice que ya se remitió en la 3197 y precisa que el monto de Crece regular es
+     «máximo y único» de $5.000.000, y de $9.000.000 en Crece Sostenible desde 2025. En el ejemplo, cada comuna da
+     exactamente $5.000.000 por adjudicado.
+  3. Rendición aprobada: planilla de Crece oferta regular, por región, 2023-2025 («rendido 100 % del subsidio
+     aprobado»); nota de O'Higgins: excluye 343 beneficiarios FNDR 2023. Sin comuna ni 2026.
+- Cotejo con el amparo C16118-26 (fundamentos de la entrada del 16-11):
+  - (1) monto total: no viene; la frase «máximo y único» permite calcular el total de Crece regular, pero no separa
+    las convocatorias de Crece Sostenible y no dice nada de los otros cinco programas.
+  - (2) rendición aprobada: viene solo para Crece regular, por región; faltan los otros cinco programas de la 3197
+    (Emprende, Abeja, Mejora Negocios, Almacén, Modo Empleo), la comuna y 2026.
+  - (3) Crece por comuna y las 106 convocatorias: remite a una fuente pública, con un solo ejemplo.
+  - Veredicto: trae parte de lo omitido, solo de Crece. El resto del amparo sigue sin respuesta.
+
+### Pendiente
+- Sergio decide si se avisa al CPLT en el C16118-26. Recomendación: avisar, con lo que llegó y lo que sigue faltando,
+  para que la respuesta de la 3223 no se lea como cumplimiento de todo el amparo. Plazo de amparo propio de la 3223:
+  15-12-2026 (script de transparencia).
+- Bajar del Explorador la cobertura comunal de Crece 2023-2025 y ver si separa postulaciones de beneficiarios.
+
+### Estado del repo
+- Solo cambia esta continuidad. `data-raw/` sigue fuera de git.
+
 ## 2026-11-16 — amparo al CPLT por SERCOTEC AH012T0003197 (desde la sesión «Postulaciones»)
 
 ### Hecho
