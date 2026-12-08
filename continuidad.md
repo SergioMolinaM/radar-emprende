@@ -1,5 +1,19 @@
 # Continuidad — Radar Emprende (antes Radar Pyme)
 
+## 2026-12-08 — respuesta de CORFO a la AH004T0008155 archivada (desde la sesión «Raíz»)
+
+### Hecho
+- La respuesta del 30-11 a la aclaración AH004T0008155 llegó reenviada por CORFO el 07-12 (Gmail 1a251f00c6bbaab2).
+  Archivada en `data-raw/transparencia/corfo-AH004T0008155/`: carta de respuesta y una resolución adjunta («SLI_RE_22_04_2024_00073
+  CIERRA INSTRUMENTOS DE FINANCIAMIENT…», por su nombre de archivo). Sin el acuse. No leídas.
+
+### Pendiente
+- Leer la carta y la resolución (en el sandbox, material de terceros) y cotejar con los tres puntos de la aclaración
+  (comuna, «Localización», programas regionales; entrada del 02-11). Con eso, decidir si se reclama al CPLT.
+
+### Estado del repo
+- Solo cambia esta continuidad. `data-raw/` sigue fuera de git.
+
 ## 2026-12-04 — respuesta de SERCOTEC a la AH012T0003223 (desde la sesión «Raíz»)
 
 ### Hecho
